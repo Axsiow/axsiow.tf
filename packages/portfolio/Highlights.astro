@@ -4,13 +4,11 @@ import type { Highlight } from './types.ts'
 interface Props {
   highlights: Highlight[]
   title?: string
-  intro?: string
 }
 
 const {
   highlights,
-  title = 'Selected highlights',
-  intro = 'The problems behind these systems and how I built them.',
+  title = 'Éducation',
 } = Astro.props
 ---
 
@@ -21,8 +19,6 @@ const {
   >
     {title}
   </h2>
-  <p class="text-muted-foreground mt-2 max-w-2xl text-sm">{intro}</p>
-
   <ol class="mt-8 space-y-6">
     {highlights.map((system) => (
       <li class="border-border/70 bg-muted/15 rounded-xl border p-5 sm:p-6">
@@ -33,19 +29,27 @@ const {
 
         <dl class="mt-4 grid gap-x-6 gap-y-3 text-[0.95rem] leading-relaxed sm:grid-cols-[7rem_minmax(0,1fr)]">
           <dt class="text-muted-foreground text-xs font-medium tracking-wide uppercase sm:pt-1">
-            Problem
+            Description
           </dt>
-          <dd class="text-foreground/85">{system.problem}</dd>
+          <dd class="text-foreground/85">{system.description}</dd>
 
-          <dt class="text-muted-foreground text-xs font-medium tracking-wide uppercase sm:pt-1">
-            Approach
-          </dt>
-          <dd class="text-foreground/85">{system.approach}</dd>
+          {system.approach && (
+            <>
+              <dt class="text-muted-foreground text-xs font-medium tracking-wide uppercase sm:pt-1">
+                Approach
+              </dt>
+              <dd class="text-foreground/85">{system.approach}</dd>
+            </>
+          )}
 
-          <dt class="text-muted-foreground text-xs font-medium tracking-wide uppercase sm:pt-1">
-            Result
-          </dt>
-          <dd class="text-foreground/85">{system.result}</dd>
+          {system.result && (
+            <>
+              <dt class="text-muted-foreground text-xs font-medium tracking-wide uppercase sm:pt-1">
+                Result
+              </dt>
+              <dd class="text-foreground/85">{system.result}</dd>
+            </>
+          )}
         </dl>
 
         <ul class="mt-4 flex flex-wrap gap-1.5">

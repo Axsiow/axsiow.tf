@@ -78,9 +78,9 @@ export type Role = {
 export type Highlight = {
   title: string
   context: string
-  problem: string
-  approach: string
-  result: string
+  description: string
+  approach?: string
+  result?: string
   stack: string[]
 }
 
@@ -97,11 +97,17 @@ export type Place = {
   link: string
 }
 
+export type ShelfCategory =
+  | 'reseaux'
+  | 'systemes'
+  | 'cybersecurite'
+  | 'developpement'
+
 export type ShelfItem = {
   title: string
   author: string
-  category: 'build' | 'craft' | 'life'
-  href: string
+  category: ShelfCategory | ShelfCategory[]
+  href?: string
   external?: boolean
 }
 

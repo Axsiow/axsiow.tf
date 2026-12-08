@@ -1,7 +1,6 @@
 {
   "extends": "astro/tsconfigs/strict",
   "compilerOptions": {
-    "baseUrl": ".",
     "paths": {
       "@terrazzo/ui": ["./packages/ui/index.ts"],
       "@terrazzo/ui/*": ["./packages/ui/*"],

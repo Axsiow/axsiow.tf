@@ -3,107 +3,110 @@ import {
   type Folder,
   type Place,
   type ShelfItem,
-} from '@terrazzo/portfolio'
-import { LINKS } from '../config.ts'
-import { ROLES } from './work.ts'
+} from "@terrazzo/portfolio"
+import { LINKS } from "../config.ts"
+import { ROLES } from "./work.ts"
 
 export const INTRO = {
-  greeting: "Hey, I'm Alex!",
-  /** Portrait shown next to the bio; replace public/me.svg with your photo or drawing. */
-  portrait: '/me.svg',
-  portraitAlt: 'Illustrated portrait of Alex Morgan',
+  greeting: "hey, I'm Enzo!",
+  portrait: "/portrait.webp",
+  portraitAlt: "Portrait of Enzo Fogliano",
   paragraphs: [
-    `I'm a product engineer with ${yearsOfExperience(ROLES)} years of building web apps, design systems, and internal tools. I like owning a problem the whole way: figure out what is worth building, design it, ship it, then check that it actually helped.`,
-    'Right now I lead the design system at Northwind Labs, where four product teams build on the same components, tokens, and docs. Before that I built client apps at Acme Studio and wrote my first production code at Initech.',
-    "Outside work I'm usually out with a camera, or tinkering with small open source tools.",
+    `bio 1 ${yearsOfExperience(ROLES)} years`,
+    "bio 2",
+    "bio 3",
   ],
 }
 
 export const FOLDERS: Folder[] = [
-  { id: '01', category: 'build', tools: ['typescript', 'react', 'node'] },
-  { id: '02', category: 'data', tools: ['postgres', 'sqlite', 'duckdb'] },
-  { id: '03', category: 'design', tools: ['figma', 'tokens', 'motion'] },
-  { id: '04', category: 'ship', tools: ['astro', 'docker', 'ci'] },
+  { id: "01", category: "build", tools: ["typescript", "react", "node"] },
+  { id: "02", category: "data", tools: ["postgres", "sqlite", "duckdb"] },
+  { id: "03", category: "design", tools: ["figma", "tokens", "motion"] },
+  { id: "04", category: "ship", tools: ["astro", "docker", "ci"] },
 ]
 
 /** Map embeds come from openstreetmap.org → Share → HTML. */
 export const PLACES: Place[] = [
-  {
-    id: 'current',
-    code: 'PT',
-    label: 'Current',
-    note: 'Based in Lisbon, Portugal.',
-    coords: '38.7223° N, 9.1393° W',
-    embed:
-      'https://www.openstreetmap.org/export/embed.html?bbox=-9.1993%2C38.6923%2C-9.0793%2C38.7523&layer=mapnik&marker=38.7223%2C-9.1393',
-    link: 'https://www.openstreetmap.org/?mlat=38.7223&mlon=-9.1393#map=13/38.7223/-9.1393',
-  },
-  {
-    id: 'studied',
-    code: 'OP',
-    label: 'Studied',
-    note: 'Studied in Porto, Portugal.',
-    coords: '41.1579° N, 8.6291° W',
-    embed:
-      'https://www.openstreetmap.org/export/embed.html?bbox=-8.6691%2C41.1279%2C-8.5891%2C41.1879&layer=mapnik&marker=41.1579%2C-8.6291',
-    link: 'https://www.openstreetmap.org/?mlat=41.1579&mlon=-8.6291#map=13/41.1579/-8.6291',
-  },
+  // {
+  //   id: "current",
+  //   code: "PT",
+  //   label: "Current",
+  //   note: "Based in Lisbon, Portugal.",
+  //   coords: "38.7223° N, 9.1393° W",
+  //   embed:
+  //     "https://www.openstreetmap.org/export/embed.html?bbox=-9.1993%2C38.6923%2C-9.0793%2C38.7523&layer=mapnik&marker=38.7223%2C-9.1393",
+  //   link: "https://www.openstreetmap.org/?mlat=38.7223&mlon=-9.1393#map=13/38.7223/-9.1393",
+  // },
+  // {
+  //   id: "studied",
+  //   code: "OP",
+  //   label: "Studied",
+  //   note: "Studied in Porto, Portugal.",
+  //   coords: "41.1579° N, 8.6291° W",
+  //   embed:
+  //     "https://www.openstreetmap.org/export/embed.html?bbox=-8.6691%2C41.1279%2C-8.5891%2C41.1879&layer=mapnik&marker=41.1579%2C-8.6291",
+  //   link: "https://www.openstreetmap.org/?mlat=41.1579&mlon=-8.6291#map=13/41.1579/-8.6291",
+  // },
 ]
 
 export const SHELF: ShelfItem[] = [
   {
-    title: 'Open Source',
-    author: 'GitHub',
-    category: 'build',
-    href: LINKS.github,
-    external: true,
+    title: "Cisco / Palo Alto",
+    author: "",
+    category: ["reseaux", "cybersecurite"],
   },
   {
-    title: 'UI Experiments',
-    author: 'Dribbble',
-    category: 'craft',
-    href: LINKS.dribbble,
-    external: true,
+    title: "Git",
+    author: "",
+    category: "developpement",
   },
   {
-    title: 'Design Work',
-    author: 'Behance',
-    category: 'craft',
-    href: LINKS.behance,
-    external: true,
+    title: "Fedora / RHEL / Ubutnu / Debian",
+    author: "",
+    category: "systemes",
   },
   {
-    title: 'Writing',
-    author: 'DEV',
-    category: 'build',
-    href: LINKS.devto,
-    external: true,
+    title: "Windows",
+    author: "",
+    category: "systemes",
   },
   {
-    title: 'Photography',
-    author: 'Instagram',
-    category: 'life',
-    href: LINKS.instagram,
-    external: true,
+    title: "GNS3",
+    author: "",
+    category: ["reseaux", "cybersecurite"],
   },
   {
-    title: 'Travel',
-    author: 'Instagram',
-    category: 'life',
-    href: LINKS.instagram,
-    external: true,
+    title: "Docker / Podman",
+    author: "",
+    category: "systemes",
   },
-  { title: 'Journal', author: 'This site', category: 'build', href: '/blog/' },
+  {
+    title: "NMAP",
+    author: "",
+    category: ["reseaux", "cybersecurite"],
+  },
+  {
+    title: "SNORT",
+    author: "",
+    category: ["reseaux", "cybersecurite"],
+  },
+  {
+    title: "Wireshark",
+    author: "",
+    category: ["reseaux", "cybersecurite"],
+  },
+  {
+    title: "CVE",
+    author: "",
+    category: "cybersecurite",
+  },
 ]
 
 export const PHOTOS = {
-  title: 'Recent photos',
-  link: { label: 'Instagram', href: LINKS.instagram },
+  title: "projet recent",
+  link: { label: "repository Github", href: "https://github.com/EIDA/oculus-monitoring-backend" },
   categories: [
-    { label: 'All', href: LINKS.instagram },
-    { label: 'Streets', href: LINKS.instagram },
-    { label: 'Travel', href: LINKS.instagram },
-    { label: 'Design', href: LINKS.dribbble },
+    { label: "OCULUS Monitoring (CNRS)", href: "https://github.com/EIDA/oculus-monitoring-backend" }
   ],
-  text: 'Travel photos and visual notes live on Instagram: coastlines, streets, and whatever else was worth stopping for.',
+  text: "Développement d'un outil de monitoring global de la qualité des données sismologiques européennes",
 }
