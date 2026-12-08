@@ -134,3 +134,6 @@ dist
 
 # github
 .github/
+
+# astro
+.astro/
